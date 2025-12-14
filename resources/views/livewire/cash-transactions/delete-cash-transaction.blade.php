@@ -4,7 +4,7 @@
     <div class="modal-dialog">
       <div class="modal-content">
         <div class="modal-header">
-          <h1 class="modal-title fs-5" id="deleteModalLabel">Hapus Data Transaksi Kas</h1>
+          <h1 class="modal-title fs-5" id="deleteModalLabel">Hapus Data Transaksi SPP</h1>
           <button wire:loading.attr="disabled" type="button" class="btn-close" data-bs-dismiss="modal"
             aria-label="Close"></button>
         </div>
